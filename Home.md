@@ -1,13 +1,6 @@
 Traduction française de https://github.com/ncase/ballot (work in progress)
 
-# Questions
-## balises `<meta>`
-mettre mon propre twitter handle ?
 
-## orthographe inclusive ?
-utiliser l'orthographe inclusive ? (avec des points médians, tant qu'à faire ^^;)
-* élécteur/trice ? :|
-* !! crazy idea: proposer une version avec et une version sans orthographe inclusive ? :O
 
 # Fautes dans la version originale ?
 ## pas de point ?
