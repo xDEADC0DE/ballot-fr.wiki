@@ -31,8 +31,3 @@ utiliser l'orthographe inclusive ? (avec des points médians, tant qu'à faire ^
 
 # Bugs ?
 * le bouton reset ne réaffiche pas les candidats ?
-
-
-# TODO après avoir tout traduit :
-* revoir typographie; guillemets françaises, etc.
-* élargir un peu la largeur du texte ? Français plus large que l'anglais&hellip;
