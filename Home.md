@@ -9,9 +9,6 @@ utiliser l'orthographe inclusive ? (avec des points médians, tant qu'à faire ^
 * élécteur/trice ? :|
 * !! crazy idea: proposer une version avec et une version sans orthographe inclusive ? :O
 
-# Exemples à trouver
-[[Exemples à trouver]]
-
 # Fautes dans la version originale ?
 ## pas de point ?
 * `"nationalist&rdquo;) Let's also"`
