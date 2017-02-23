@@ -1,4 +1,7 @@
 # Questions
+## exemples français
+OK pour remplacer les références aux élections US à la présidentielle française (j'ai hésité à le faire, j'ai préféré les laisser en attendant de décider)
+
 ## balises `<meta>`
 Est-ce qu'on change les balises meta ? Twitter handle, etc.
 
