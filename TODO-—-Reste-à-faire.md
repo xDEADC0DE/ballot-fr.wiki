@@ -12,4 +12,5 @@ utiliser l'orthographe inclusive ? (avec des points médians, tant qu'à faire ^
 
 # À faire une fois la traduction OK
 * revoir typographie; guillemets françaises, etc.
+* utiliser les entities html (`&nbsp;`, `&hellip;`, etc.)
 * élargir un peu la largeur du texte ? Français plus large que l'anglais&hellip;
